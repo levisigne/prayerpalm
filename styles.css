@@ -31,7 +31,7 @@ body {
 #lingling-o {
     display:block;
     filter:invert();
-    max-width: 60px;
+    max-width: 55px;
     margin: 0px auto 20px;
 }
 
@@ -57,12 +57,12 @@ body {
 
 .menu a {
     font-family: 'Lexend', sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     /* border: 2px solid rgb(240, 233, 233); */
     border-radius: 1px;
     text-decoration: none;
     text-transform: uppercase;
-    letter-spacing: 0.10em;
+    letter-spacing: 0.11em;
     transition: all .7s ease;
     display: flex;
     justify-content: center;
@@ -111,15 +111,15 @@ body {
 }
 
 h1 {
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 400;
-    margin: 60px 0px 12px;
+    margin: 60px 0px 16px;
 }
 
 p {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 300;
-    line-height: 26px;
-    margin-bottom: 14px;
+    line-height: 28px;
+    margin-bottom: 16px;
 }
 
